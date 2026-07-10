@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CroSlay | Handmade with Love</title>  <!--tab jab khulta hai toh "New tab" likha hota hai wahan yeh likha hoga-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER / HERO ===== -->
+  <header class="hero">
+    <nav class="nav">
+      <span class="logo">CroSlay</span>     <!-- bilkul shuro mein jo likha hai sab se pehle gallery, about, order ke upar-->
+      <div class="nav-links">
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About</a>
+        <a href="#contact">Order</a>
+      </div>
+    </nav>
+
+    <div class="hero-content">
+      <p class="eyebrow">Handmade &middot; One stitch at a time</p>
+      <h1>CroSlay</h1>   <!--Sab se baara jo likha wa hai website pe-->
+      <p class="hero-tagline">Soft, cozy, handmade crochet pieces &mdash; made with care, one loop at a time.</p>
+      <a href="#gallery" class="btn btn-primary">See the Collection</a>
+    </div>
+  </header>
+
+  <div class="stitch-divider" aria-hidden="true"></div>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="about">
+    <div class="about-image placeholder-box">
+      <span>Photo coming soon</span>
+    </div>
+    <div class="about-text">
+      <p class="eyebrow">The Maker</p>
+      <h2>Hi, I'm Insha 👋</h2>    <!--Yahan jahan insha ka naam aaye ga (ab yahan poora naam likhna hai ya middle hi woh baad mein confirm karlein gay)-->
+      <p>
+        I've been crocheting for 2 years, turning skeins of yarn into cozy,
+        one-of-a-kind pieces. Every item here is handmade with care &mdash;
+        no two pieces are ever exactly alike, and that's the best part.     <!--isko change karna hua toh kar lein gay baad mein yeh insha ka intro hai-->
+      </p>
+      <p>
+        From amigurumi to blankets to bags, each stitch is made slowly and
+        with love. Take a look at the collection below!
+      </p>
+    </div>
+  </section>
+
+  <div class="stitch-divider" aria-hidden="true"></div>
+
+  <!-- ===== GALLERY ===== -->
+  <section id="gallery" class="gallery-section">
+    <p class="eyebrow center">The Collection</p>
+    <h2 class="center">Handmade Pieces</h2>
+
+    <div class="gallery-grid">
+
+      <div class="product-card">
+        <div class="product-image placeholder-box">
+          <span>Photo coming soon</span>
+        </div>
+        <h3>Custom Amigurumi (Of Your Choice!) </h3>
+        <p class="price">DM for your favorite character or animal </p>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image placeholder-box">
+          <span>Photo coming soon</span>
+        </div>
+        <h3>Crochet Tote Bag</h3>
+        <p class="price">DM for price</p>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image placeholder-box">
+          <span>Photo coming soon</span>
+        </div>
+        <h3>Flower Coasters</h3>
+        <p class="price">DM for price</p>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image placeholder-box">
+          <span>Photo coming soon</span>
+        </div>
+        <h3>Baby Booties</h3>
+        <p class="price">DM for price</p>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image placeholder-box">
+          <span>Photo coming soon</span>
+        </div>
+        <h3>Granny Square Scarf</h3>
+        <p class="price">DM for price</p>
+      </div>
+
+    </div>
+    <p class="center gallery-note">...and many more! Message us to see the full collection.</p> 
+  </section>     <!--is section se saare product display hongay-->
+
+  <div class="stitch-divider" aria-hidden="true"></div>
+
+  <!-- ===== CONTACT / ORDER ===== -->
+  <section id="contact" class="contact">
+    <p class="eyebrow center">Get In Touch</p>
+    <h2 class="center">Like Something? Let's Talk.</h2>
+    <p class="center contact-subtext">
+      Every piece is made to order &mdash; message on WhatsApp or Instagram
+      to check availability, pricing, and turnaround time.
+    </p>
+
+    <div class="contact-buttons">
+      <!-- Yeh insha ka number hai direct click karke whatshapp ki chat khul jaye gi  -->
+      <a href="https://wa.me/923312935603?text=Hi!%20Insha'm%20interested%20in%20one%20of%20your%20crochet%20pieces"
+         class="btn btn-whatsapp" target="_blank" rel="noopener">
+        WhatsApp Us
+      </a>
+      <!-- Yeh insha ke instagram ka direct link hai -->
+      <a href="https://instagram.com/croslayyy_145" class="btn btn-instagram" target="_blank" rel="noopener">
+        View on Instagram
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> CroSlay &mdash; Made with 🧶 and patience.</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
